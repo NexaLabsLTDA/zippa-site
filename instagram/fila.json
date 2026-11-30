@@ -222,8 +222,9 @@
         "instagram",
         "facebook"
       ],
-      "publicado": false,
-      "legenda": "Último dia dos 72 anos de Engenheiro Beltrão.\n\nAlmoço do leitão à pururuca no Salão Paroquial, com convites vendidos pela APAE. À noite, encerramento com Munhoz & Mariano, no centro da cidade.\n\nA volta é de Zippa.\n\n#EngenheiroBeltrao #72Anos #Zippa #Parana #Festa"
+      "publicado": true,
+      "legenda": "Último dia dos 72 anos de Engenheiro Beltrão.\n\nAlmoço do leitão à pururuca no Salão Paroquial, com convites vendidos pela APAE. À noite, encerramento com Munhoz & Mariano, no centro da cidade.\n\nA volta é de Zippa.\n\n#EngenheiroBeltrao #72Anos #Zippa #Parana #Festa",
+      "cancelado": "data passou — não publicar"
     },
     {
       "id": "72anos-festa",

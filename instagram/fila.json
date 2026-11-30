@@ -246,6 +246,42 @@
           "link": "https://www.facebook.com/635483882987608_122225104832892143"
         }
       }
+    },
+    {
+      "id": "natal-roleta-30",
+      "data": "2026-11-30",
+      "hora": "23:50",
+      "imagem": "instagram/natal-roleta-30.png",
+      "canais": [
+        "instagram",
+        "facebook"
+      ],
+      "publicado": false,
+      "legenda": "Natal Premiado da Zippa: gire a roleta e ganhe até R$ 10 de desconto na corrida.\n\nUm giro por pessoa a cada 7 dias, cupom de uso único.\n\nBaixe em zippa.com.br\n\nCentral: (44) 3142-1244 · @zippaoficial\n\n#Zippa #NatalPremiado #Desconto #CorridaDeApp #Parana"
+    },
+    {
+      "id": "natal-cidade-02",
+      "data": "2026-12-02",
+      "hora": "11:00",
+      "imagem": "instagram/natal-cidade-02.png",
+      "canais": [
+        "instagram",
+        "facebook"
+      ],
+      "publicado": false,
+      "legenda": "Dezembro na rua, luz na praça e a Zippa levando você.\n\nO Natal Premiado está no ar: gire a roleta no app e ganhe até R$ 10 de desconto na corrida.\n\nCentral: (44) 3142-1244 · zippa.com.br\n\n#Zippa #Natal #CorridaPorApp #Parana"
+    },
+    {
+      "id": "natal-giro-09",
+      "data": "2026-12-09",
+      "hora": "11:00",
+      "imagem": "instagram/natal-giro-09.png",
+      "canais": [
+        "instagram",
+        "facebook"
+      ],
+      "publicado": false,
+      "legenda": "Já girou a roleta esta semana?\n\nNo Natal Premiado da Zippa são até R$ 10 de desconto na corrida — um giro por pessoa a cada 7 dias, com cupom de uso único.\n\nzippa.com.br\n\n#Zippa #NatalPremiado #Desconto #Parana"
     }
   ]
 }

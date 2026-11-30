@@ -9,3 +9,4 @@
 | 2026-11-26 | festa-26-vespera | https://www.instagram.com/p/DgONat9G-aY/ | https://www.facebook.com/635483882987608_122225381600892143 |
 | 2026-11-27 | grid-09-franquia | https://www.instagram.com/p/DgQm21iEqEF/ | https://www.facebook.com/635483882987608_122225489852892143 |
 | 2026-11-28 | festa-28-sabado | https://www.instagram.com/p/DgSRMjFEulJ/ | https://www.facebook.com/635483882987608_122225571122892143 |
+| 2026-11-30 | natal-roleta-30 | https://www.instagram.com/p/DgYDkdWkinq/ | https://www.facebook.com/635483882987608_122225916530892143 |

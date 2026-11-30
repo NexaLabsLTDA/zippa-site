@@ -256,8 +256,18 @@
         "instagram",
         "facebook"
       ],
-      "publicado": false,
-      "legenda": "Natal Premiado da Zippa: gire a roleta e ganhe até R$ 10 de desconto na corrida.\n\nUm giro por pessoa a cada 7 dias, cupom de uso único.\n\nBaixe em zippa.com.br\n\nCentral: (44) 3142-1244 · @zippaoficial\n\n#Zippa #NatalPremiado #Desconto #CorridaDeApp #Parana"
+      "publicado": true,
+      "legenda": "Natal Premiado da Zippa: gire a roleta e ganhe até R$ 10 de desconto na corrida.\n\nUm giro por pessoa a cada 7 dias, cupom de uso único.\n\nBaixe em zippa.com.br\n\nCentral: (44) 3142-1244 · @zippaoficial\n\n#Zippa #NatalPremiado #Desconto #CorridaDeApp #Parana",
+      "resultado": {
+        "instagram": {
+          "media_id": "18132305363498108",
+          "link": "https://www.instagram.com/p/DgYDkdWkinq/"
+        },
+        "facebook": {
+          "post_id": "635483882987608_122225916530892143",
+          "link": "https://www.facebook.com/635483882987608_122225916530892143"
+        }
+      }
     },
     {
       "id": "natal-cidade-02",

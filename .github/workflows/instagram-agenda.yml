@@ -6,10 +6,11 @@ on:
       - "instagram/fila.json"
       - "instagram/agenda.py"
       - ".github/workflows/instagram-agenda.yml"
-  # Agendamento desligado em 28/11/2026. O cron do GitHub atrasou 7 a 9 h
-  # e em 28/11 entregou uma unica execucao (03:30Z), fora de qualquer slot.
-  # A publicacao no horario passou para um gatilho do Google Apps Script
-  # (a cada 15 min) que le esta mesma fila. Aqui fica so o disparo manual.
+  # De volta desde 03/12/2026: o gatilho do Google Apps Script parou de rodar e as
+  # marcas ficaram dias sem publicar. O agenda.py só publica o que venceu, então
+  # repetir é inofensivo. Janela das 08h às 23h59 de Brasília.
+  schedule:
+    - cron: "*/15 11-23,0-2 * * *"
   workflow_dispatch:
     inputs:
       simular:

@@ -61,3 +61,5 @@ jobs:
           else
             echo "nada mudou"
           fi
+
+# reagendado em 04/12/2026 — cron re-registrado pelo painel

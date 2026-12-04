@@ -154,8 +154,18 @@
         "instagram",
         "facebook"
       ],
-      "publicado": false,
-      "legenda": "Seu restaurante na Zippa.\n\nCardápio no app, entregador da própria cidade e pedidos acompanhados em tempo real.\n\n📞 Fale com a Central: (44) 3142-1244\n\n#Zippa #Delivery #Lojista"
+      "publicado": true,
+      "legenda": "Seu restaurante na Zippa.\n\nCardápio no app, entregador da própria cidade e pedidos acompanhados em tempo real.\n\n📞 Fale com a Central: (44) 3142-1244\n\n#Zippa #Delivery #Lojista",
+      "resultado": {
+        "instagram": {
+          "media_id": "18080933633444371",
+          "link": "https://www.instagram.com/p/DghxEe3mPvu/"
+        },
+        "facebook": {
+          "post_id": "635483882987608_122226434192892143",
+          "link": "https://www.facebook.com/635483882987608_122226434192892143"
+        }
+      }
     },
     {
       "id": "grid-07-taxa",

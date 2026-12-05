@@ -12,3 +12,4 @@
 | 2026-11-30 | natal-roleta-30 | https://www.instagram.com/p/DgYDkdWkinq/ | https://www.facebook.com/635483882987608_122225916530892143 |
 | 2026-12-03 | natal-cidade-02 | https://www.instagram.com/p/DgfobtPGJC4/ | https://www.facebook.com/635483882987608_122226329564892143 |
 | 2026-12-04 | grid-08-lojista | https://www.instagram.com/p/DghxEe3mPvu/ | https://www.facebook.com/635483882987608_122226434192892143 |
+| 2026-12-05 | grid-06-prova | https://www.instagram.com/p/DgkccRuESx3/ | https://www.facebook.com/635483882987608_122226577202892143 |

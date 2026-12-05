@@ -130,8 +130,18 @@
         "instagram",
         "facebook"
       ],
-      "publicado": false,
-      "legenda": "Quem anda, recomenda.\n\nNota 4,9 no app, mais de 5 mil usuários e atendimento humano na Central.\n\n📲 Baixe grátis: zippa.com.br/links\n\n#Zippa #ZippaOficial"
+      "publicado": true,
+      "legenda": "Quem anda, recomenda.\n\nNota 4,9 no app, mais de 5 mil usuários e atendimento humano na Central.\n\n📲 Baixe grátis: zippa.com.br/links\n\n#Zippa #ZippaOficial",
+      "resultado": {
+        "instagram": {
+          "media_id": "17958168702321511",
+          "link": "https://www.instagram.com/p/DgkccRuESx3/"
+        },
+        "facebook": {
+          "post_id": "635483882987608_122226577202892143",
+          "link": "https://www.facebook.com/635483882987608_122226577202892143"
+        }
+      }
     },
     {
       "id": "grid-05-seguranca",

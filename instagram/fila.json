@@ -152,8 +152,18 @@
         "instagram",
         "facebook"
       ],
-      "publicado": false,
-      "legenda": "Pediu seu número? Não passe.\n\nNenhum motorista da Zippa precisa do seu telefone — a corrida acontece dentro do app. Confirme a placa, compartilhe a viagem e denuncie pelo app.\n\n#Zippa #Seguranca"
+      "publicado": true,
+      "legenda": "Pediu seu número? Não passe.\n\nNenhum motorista da Zippa precisa do seu telefone — a corrida acontece dentro do app. Confirme a placa, compartilhe a viagem e denuncie pelo app.\n\n#Zippa #Seguranca",
+      "resultado": {
+        "instagram": {
+          "media_id": "17887428978528149",
+          "link": "https://www.instagram.com/p/DgnBQLslqsf/"
+        },
+        "facebook": {
+          "post_id": "635483882987608_122226701678892143",
+          "link": "https://www.facebook.com/635483882987608_122226701678892143"
+        }
+      }
     },
     {
       "id": "grid-08-lojista",

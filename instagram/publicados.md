@@ -14,3 +14,4 @@
 | 2026-12-04 | grid-08-lojista | https://www.instagram.com/p/DghxEe3mPvu/ | https://www.facebook.com/635483882987608_122226434192892143 |
 | 2026-12-05 | grid-06-prova | https://www.instagram.com/p/DgkccRuESx3/ | https://www.facebook.com/635483882987608_122226577202892143 |
 | 2026-12-06 | grid-05-seguranca | https://www.instagram.com/p/DgnBQLslqsf/ | https://www.facebook.com/635483882987608_122226701678892143 |
+| 2026-12-07 | grid-07-taxa | https://www.instagram.com/p/DgpmCiFmtxs/ | https://www.facebook.com/635483882987608_122226818654892143 |

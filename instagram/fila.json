@@ -196,8 +196,18 @@
         "instagram",
         "facebook"
       ],
-      "publicado": false,
-      "legenda": "R$ 10,05 é seu.\n\nNa corrida mínima de R$ 13, com o adesivo a taxa cai de 20% para 15% — seguro incluso.\n\n📲 App do motorista: zippa.com.br/links\n📍 Central: (44) 3142-1244\n\n#Zippa #Motorista"
+      "publicado": true,
+      "legenda": "R$ 10,05 é seu.\n\nNa corrida mínima de R$ 13, com o adesivo a taxa cai de 20% para 15% — seguro incluso.\n\n📲 App do motorista: zippa.com.br/links\n📍 Central: (44) 3142-1244\n\n#Zippa #Motorista",
+      "resultado": {
+        "instagram": {
+          "media_id": "18381620248210675",
+          "link": "https://www.instagram.com/p/DgpmCiFmtxs/"
+        },
+        "facebook": {
+          "post_id": "635483882987608_122226818654892143",
+          "link": "https://www.facebook.com/635483882987608_122226818654892143"
+        }
+      }
     },
     {
       "id": "festa-26-vespera",

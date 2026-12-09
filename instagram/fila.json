@@ -341,8 +341,18 @@
         "instagram",
         "facebook"
       ],
-      "publicado": false,
-      "legenda": "Já girou a roleta esta semana?\n\nNo Natal Premiado da Zippa são até R$ 10 de desconto na corrida — um giro por pessoa a cada 7 dias, com cupom de uso único.\n\nzippa.com.br\n\n#Zippa #NatalPremiado #Desconto #Parana"
+      "publicado": true,
+      "legenda": "Já girou a roleta esta semana?\n\nNo Natal Premiado da Zippa são até R$ 10 de desconto na corrida — um giro por pessoa a cada 7 dias, com cupom de uso único.\n\nzippa.com.br\n\n#Zippa #NatalPremiado #Desconto #Parana",
+      "resultado": {
+        "instagram": {
+          "media_id": "18103219532447175",
+          "link": "https://www.instagram.com/p/DguvpjXjbzF/"
+        },
+        "facebook": {
+          "post_id": "635483882987608_122227055678892143",
+          "link": "https://www.facebook.com/635483882987608_122227055678892143"
+        }
+      }
     }
   ]
 }

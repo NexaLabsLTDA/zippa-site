@@ -422,6 +422,18 @@
       }
     },
     {
+      "id": "z-11-chuva-mob",
+      "data": "2026-12-11",
+      "hora": "13:20",
+      "imagem": "instagram/z-11-chuva-mob.png",
+      "canais": [
+        "instagram",
+        "facebook"
+      ],
+      "publicado": false,
+      "legenda": "Chovendo? Vai de Zippa.\n\nCarro na porta, preço na tela e pagamento pelo app. Corrida mínima de R$ 13 — sem esperar na chuva.\n\n📲 zippa.com.br/links\n📍 Central: (44) 3142-1244\n\n#Zippa #Mobilidade #CorridaDeApp #DiaDeChuva #Araruna #ZippaOficial"
+    },
+    {
       "id": "z-12-corrida",
       "data": "2026-12-12",
       "hora": "11:00",

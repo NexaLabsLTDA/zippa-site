@@ -430,8 +430,18 @@
         "instagram",
         "facebook"
       ],
-      "publicado": false,
-      "legenda": "Chovendo? Vai de Zippa.\n\nCarro na porta, preço na tela e pagamento pelo app. Corrida mínima de R$ 13 — sem esperar na chuva.\n\n📲 zippa.com.br/links\n📍 Central: (44) 3142-1244\n\n#Zippa #Mobilidade #CorridaDeApp #DiaDeChuva #Araruna #ZippaOficial"
+      "publicado": true,
+      "legenda": "Chovendo? Vai de Zippa.\n\nCarro na porta, preço na tela e pagamento pelo app. Corrida mínima de R$ 13 — sem esperar na chuva.\n\n📲 zippa.com.br/links\n📍 Central: (44) 3142-1244\n\n#Zippa #Mobilidade #CorridaDeApp #DiaDeChuva #Araruna #ZippaOficial",
+      "resultado": {
+        "instagram": {
+          "media_id": "18490425007112700",
+          "link": "https://www.instagram.com/p/Dg0I0HqG8p_/"
+        },
+        "facebook": {
+          "post_id": "635483882987608_122227312910892143",
+          "link": "https://www.facebook.com/635483882987608_122227312910892143"
+        }
+      }
     },
     {
       "id": "z-12-corrida",

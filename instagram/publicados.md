@@ -19,3 +19,4 @@
 | 2026-12-11 | z-11-delivery | https://www.instagram.com/p/Dgz5O72G1ik/ | https://www.facebook.com/635483882987608_122227298132892143 |
 | 2026-12-11 | z-11-chuva | https://www.instagram.com/p/Dgz6jQkDEz2/ | https://www.facebook.com/635483882987608_122227301312892143 |
 | 2026-12-11 | z-11-chuva-v2 | https://www.instagram.com/p/Dgz72VHmqa-/ | https://www.facebook.com/635483882987608_122227302206892143 |
+| 2026-12-11 | z-11-chuva-mob | https://www.instagram.com/p/Dg0I0HqG8p_/ | https://www.facebook.com/635483882987608_122227312910892143 |

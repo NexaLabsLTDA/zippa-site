@@ -377,6 +377,18 @@
       }
     },
     {
+      "id": "z-11-chuva",
+      "data": "2026-12-11",
+      "hora": "11:20",
+      "imagem": "instagram/z-11-chuva.png",
+      "canais": [
+        "instagram",
+        "facebook"
+      ],
+      "publicado": false,
+      "legenda": "Chovendo? A gente leva.\n\nPedido pelo app, pagamento pelo app e entrega na porta. Quem sai na chuva é o entregador — com capa, farol e cuidado.\n\n📲 zippa.com.br/links\n📍 Central: (44) 3142-1244\n\n#Zippa #Delivery #DiaDeChuva #Araruna #ZippaOficial"
+    },
+    {
       "id": "z-12-corrida",
       "data": "2026-12-12",
       "hora": "11:00",

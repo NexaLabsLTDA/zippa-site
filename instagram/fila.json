@@ -408,8 +408,18 @@
         "instagram",
         "facebook"
       ],
-      "publicado": false,
-      "legenda": "Chovendo? A gente leva.\n\nPedido pelo app, pagamento pelo app e entrega na porta. Quem sai na chuva é o entregador — com capa, farol e cuidado.\n\n📲 zippa.com.br/links\n📍 Central: (44) 3142-1244\n\n#Zippa #Delivery #DiaDeChuva #Araruna #ZippaOficial"
+      "publicado": true,
+      "legenda": "Chovendo? A gente leva.\n\nPedido pelo app, pagamento pelo app e entrega na porta. Quem sai na chuva é o entregador — com capa, farol e cuidado.\n\n📲 zippa.com.br/links\n📍 Central: (44) 3142-1244\n\n#Zippa #Delivery #DiaDeChuva #Araruna #ZippaOficial",
+      "resultado": {
+        "instagram": {
+          "media_id": "18137577271817839",
+          "link": "https://www.instagram.com/p/Dgz72VHmqa-/"
+        },
+        "facebook": {
+          "post_id": "635483882987608_122227302206892143",
+          "link": "https://www.facebook.com/635483882987608_122227302206892143"
+        }
+      }
     },
     {
       "id": "z-12-corrida",

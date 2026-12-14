@@ -496,8 +496,18 @@
         "instagram",
         "facebook"
       ],
-      "publicado": false,
-      "legenda": "Rode com a Zippa.\n\nEntrega e corrida na mesma central, chamado pelo app e repasse direto. Cadastro pelo site, com documento do veículo e CNH.\n\n📲 zippa.com.br/motorista\n📍 Central: (44) 3142-1244\n\n#Zippa #Motorista #Entregador #ZippaOficial"
+      "publicado": true,
+      "legenda": "Rode com a Zippa.\n\nEntrega e corrida na mesma central, chamado pelo app e repasse direto. Cadastro pelo site, com documento do veículo e CNH.\n\n📲 zippa.com.br/motorista\n📍 Central: (44) 3142-1244\n\n#Zippa #Motorista #Entregador #ZippaOficial",
+      "resultado": {
+        "instagram": {
+          "media_id": "18114099307911960",
+          "link": "https://www.instagram.com/p/Dg7nnmNoNfl/"
+        },
+        "facebook": {
+          "post_id": "635483882987608_122227650104892143",
+          "link": "https://www.facebook.com/635483882987608_122227650104892143"
+        }
+      }
     },
     {
       "id": "z-15-comercio",

@@ -23,3 +23,4 @@
 | 2026-12-12 | z-12-corrida | https://www.instagram.com/p/Dg2d-qGjGvg/ | https://www.facebook.com/635483882987608_122227429418892143 |
 | 2026-12-13 | z-13-lojista | https://www.instagram.com/p/Dg5Cz_2kTYL/ | https://www.facebook.com/635483882987608_122227540634892143 |
 | 2026-12-14 | z-14-motorista | https://www.instagram.com/p/Dg7nnmNoNfl/ | https://www.facebook.com/635483882987608_122227650104892143 |
+| 2026-12-15 | z-15-comercio | https://www.instagram.com/p/Dg-MaIyG3rU/ | https://www.facebook.com/635483882987608_122227764746892143 |

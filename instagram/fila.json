@@ -518,8 +518,18 @@
         "instagram",
         "facebook"
       ],
-      "publicado": false,
-      "legenda": "O comércio daqui, na palma da mão.\n\nCada cidade tem o seu comércio, com gente que você conhece pelo nome. A Zippa leva até você — do pedido à entrega.\n\n📲 zippa.com.br/links\n📍 Central: (44) 3142-1244\n\n#Zippa #ComercioLocal #Parana #ZippaOficial"
+      "publicado": true,
+      "legenda": "O comércio daqui, na palma da mão.\n\nCada cidade tem o seu comércio, com gente que você conhece pelo nome. A Zippa leva até você — do pedido à entrega.\n\n📲 zippa.com.br/links\n📍 Central: (44) 3142-1244\n\n#Zippa #ComercioLocal #Parana #ZippaOficial",
+      "resultado": {
+        "instagram": {
+          "media_id": "17998370214026992",
+          "link": "https://www.instagram.com/p/Dg-MaIyG3rU/"
+        },
+        "facebook": {
+          "post_id": "635483882987608_122227764746892143",
+          "link": "https://www.facebook.com/635483882987608_122227764746892143"
+        }
+      }
     },
     {
       "id": "z-16-entrega",

@@ -562,8 +562,18 @@
         "instagram",
         "facebook"
       ],
-      "publicado": false,
-      "legenda": "A cidade inteira num app só.\n\nCorrida, entrega e comércio local: peça, receba e pague sem sair de casa. A Zippa é feita por gente daqui, para quem está aqui.\n\n📲 Baixe grátis: zippa.com.br/links\n📍 Central: (44) 3142-1244\n\n#Zippa #Delivery #Mobilidade #ZippaOficial"
+      "publicado": true,
+      "legenda": "A cidade inteira num app só.\n\nCorrida, entrega e comércio local: peça, receba e pague sem sair de casa. A Zippa é feita por gente daqui, para quem está aqui.\n\n📲 Baixe grátis: zippa.com.br/links\n📍 Central: (44) 3142-1244\n\n#Zippa #Delivery #Mobilidade #ZippaOficial",
+      "resultado": {
+        "instagram": {
+          "media_id": "18157083877545701",
+          "link": "https://www.instagram.com/p/DhDV85_D1CF/"
+        },
+        "facebook": {
+          "post_id": "635483882987608_122228050958892143",
+          "link": "https://www.facebook.com/635483882987608_122228050958892143"
+        }
+      }
     }
   ]
 }

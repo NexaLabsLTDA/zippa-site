@@ -25,3 +25,4 @@
 | 2026-12-14 | z-14-motorista | https://www.instagram.com/p/Dg7nnmNoNfl/ | https://www.facebook.com/635483882987608_122227650104892143 |
 | 2026-12-15 | z-15-comercio | https://www.instagram.com/p/Dg-MaIyG3rU/ | https://www.facebook.com/635483882987608_122227764746892143 |
 | 2026-12-16 | z-16-entrega | https://www.instagram.com/p/DhAxKLRm02R/ | https://www.facebook.com/635483882987608_122227894730892143 |
+| 2026-12-17 | z-17-fechamento | https://www.instagram.com/p/DhDV85_D1CF/ | https://www.facebook.com/635483882987608_122228050958892143 |

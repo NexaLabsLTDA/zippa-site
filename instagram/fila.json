@@ -574,6 +574,30 @@
           "link": "https://www.facebook.com/635483882987608_122228050958892143"
         }
       }
+    },
+    {
+      "id": "z-21-sobra",
+      "data": "2026-12-21",
+      "hora": "11:00",
+      "imagem": "instagram/z-21-sobra.png",
+      "canais": [
+        "instagram",
+        "facebook"
+      ],
+      "publicado": false,
+      "legenda": "Corrida de R$ 20 com o kit na lataria: R$ 4 de taxa e R$ 16 no seu bolso. Sem o kit: R$ 5 e R$ 15.\n\nA taxa é R$ 1 fixo — sistema, imposto e o seguro do app — mais 15% com kit ou 20% sem. Sem letra miúda.\n\n#motorista #rendaextra #zippa #araruna"
+    },
+    {
+      "id": "z-23-entrega",
+      "data": "2026-12-23",
+      "hora": "11:00",
+      "imagem": "instagram/z-23-entrega.png",
+      "canais": [
+        "instagram",
+        "facebook"
+      ],
+      "publicado": false,
+      "legenda": "Entrega avulsa: R$ 7 até 5 km. Loja no app: R$ 3 por pedido entregue.\n\nNa véspera do Natal, o presente que faltou ainda chega hoje — e quem entrega é gente daqui.\n\n#delivery #natal #comerciolocal #zippa"
     }
   ]
 }

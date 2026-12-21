@@ -608,6 +608,42 @@
       ],
       "publicado": false,
       "legenda": "Entrega avulsa: R$ 7 até 5 km. Loja no app: R$ 3 por pedido entregue.\n\nNa véspera do Natal, o presente que faltou ainda chega hoje — e quem entrega é gente daqui.\n\n#delivery #natal #comerciolocal #zippa"
+    },
+    {
+      "id": "z-26-corrida",
+      "data": "2026-12-26",
+      "hora": "11:00",
+      "imagem": "instagram/z-26-corrida.png",
+      "canais": [
+        "instagram",
+        "facebook"
+      ],
+      "publicado": false,
+      "legenda": "O valor aparece no app antes de você confirmar — e não muda no meio do caminho.\n\nCorrida mínima de R$ 13. Motorista e passageiro seguem segurados em todas as corridas.\n\n📲 Baixe grátis: zippa.com.br/links\n📍 Central: (44) 3142-1244\n\n#Zippa #Mobilidade #CorridaDeApp #ZippaOficial"
+    },
+    {
+      "id": "z-28-lojista",
+      "data": "2026-12-28",
+      "hora": "11:00",
+      "imagem": "instagram/z-28-lojista.png",
+      "canais": [
+        "instagram",
+        "facebook"
+      ],
+      "publicado": false,
+      "legenda": "O cliente pede pelo app, o pedido cai na central e a entrega sai daqui.\n\nSeu comércio na Zippa: R$ 3 por pedido entregue. Entrega avulsa: R$ 7 até 5 km.\n\n📲 Seja parceiro: zippa.com.br/parceiro\n📍 Central: (44) 3142-1244\n\n#Zippa #Lojista #Delivery #ZippaOficial"
+    },
+    {
+      "id": "z-30-ano",
+      "data": "2026-12-30",
+      "hora": "11:00",
+      "imagem": "instagram/z-30-ano.png",
+      "canais": [
+        "instagram",
+        "facebook"
+      ],
+      "publicado": false,
+      "legenda": "Em 2027, a cidade inteira no mesmo app: corrida, entrega e comércio local.\n\nA Zippa é feita por gente daqui, para quem está aqui. Baixe grátis.\n\n📲 Baixe grátis: zippa.com.br/links\n📍 Central: (44) 3142-1244\n\n#Zippa #AnoNovo #Delivery #Mobilidade #ZippaOficial"
     }
   ]
 }

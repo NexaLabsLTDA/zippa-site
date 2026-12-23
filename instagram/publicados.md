@@ -27,3 +27,4 @@
 | 2026-12-16 | z-16-entrega | https://www.instagram.com/p/DhAxKLRm02R/ | https://www.facebook.com/635483882987608_122227894730892143 |
 | 2026-12-17 | z-17-fechamento | https://www.instagram.com/p/DhDV85_D1CF/ | https://www.facebook.com/635483882987608_122228050958892143 |
 | 2026-12-21 | z-21-sobra | https://www.instagram.com/p/DhOG9Y_GOIy/ | https://www.facebook.com/635483882987608_122228593796892143 |
+| 2026-12-23 | z-23-entrega | https://www.instagram.com/p/DhSyxNGDaGu/ | https://www.facebook.com/635483882987608_122228924798892143 |

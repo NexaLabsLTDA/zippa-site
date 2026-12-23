@@ -606,8 +606,18 @@
         "instagram",
         "facebook"
       ],
-      "publicado": false,
-      "legenda": "Entrega avulsa: R$ 7 até 5 km. Loja no app: R$ 3 por pedido entregue.\n\nNa véspera do Natal, o presente que faltou ainda chega hoje — e quem entrega é gente daqui.\n\n#delivery #natal #comerciolocal #zippa"
+      "publicado": true,
+      "legenda": "Entrega avulsa: R$ 7 até 5 km. Loja no app: R$ 3 por pedido entregue.\n\nNa véspera do Natal, o presente que faltou ainda chega hoje — e quem entrega é gente daqui.\n\n#delivery #natal #comerciolocal #zippa",
+      "resultado": {
+        "instagram": {
+          "media_id": "17958426948338620",
+          "link": "https://www.instagram.com/p/DhSyxNGDaGu/"
+        },
+        "facebook": {
+          "post_id": "635483882987608_122228924798892143",
+          "link": "https://www.facebook.com/635483882987608_122228924798892143"
+        }
+      }
     },
     {
       "id": "z-26-corrida",

@@ -29,3 +29,5 @@
 | 2026-12-21 | z-21-sobra | https://www.instagram.com/p/DhOG9Y_GOIy/ | https://www.facebook.com/635483882987608_122228593796892143 |
 | 2026-12-23 | z-23-entrega | https://www.instagram.com/p/DhSyxNGDaGu/ | https://www.facebook.com/635483882987608_122228924798892143 |
 | 2026-12-26 | z-26-corrida | https://www.instagram.com/p/DhahJ9GlKrh/ | https://www.facebook.com/635483882987608_122229282296892143 |
+| 2026-12-26 | show-zeze-feed | https://www.instagram.com/p/Dha8asdmLMQ/ | https://www.facebook.com/635483882987608/posts/122229301970892143 |
+| 2026-12-26 | show-zeze-reel | https://www.instagram.com/reel/Dha8mfyhqPu/ | — |

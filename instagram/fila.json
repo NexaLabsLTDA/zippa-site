@@ -628,8 +628,18 @@
         "instagram",
         "facebook"
       ],
-      "publicado": false,
-      "legenda": "O valor aparece no app antes de você confirmar — e não muda no meio do caminho.\n\nCorrida mínima de R$ 13. Motorista e passageiro seguem segurados em todas as corridas.\n\n📲 Baixe grátis: zippa.com.br/links\n📍 Central: (44) 3142-1244\n\n#Zippa #Mobilidade #CorridaDeApp #ZippaOficial"
+      "publicado": true,
+      "legenda": "O valor aparece no app antes de você confirmar — e não muda no meio do caminho.\n\nCorrida mínima de R$ 13. Motorista e passageiro seguem segurados em todas as corridas.\n\n📲 Baixe grátis: zippa.com.br/links\n📍 Central: (44) 3142-1244\n\n#Zippa #Mobilidade #CorridaDeApp #ZippaOficial",
+      "resultado": {
+        "instagram": {
+          "media_id": "18152185225606843",
+          "link": "https://www.instagram.com/p/DhahJ9GlKrh/"
+        },
+        "facebook": {
+          "post_id": "635483882987608_122229282296892143",
+          "link": "https://www.facebook.com/635483882987608_122229282296892143"
+        }
+      }
     },
     {
       "id": "z-28-lojista",

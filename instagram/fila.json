@@ -650,8 +650,18 @@
         "instagram",
         "facebook"
       ],
-      "publicado": false,
-      "legenda": "O cliente pede pelo app, o pedido cai na central e a entrega sai daqui.\n\nSeu comércio na Zippa: R$ 3 por pedido entregue. Entrega avulsa: R$ 7 até 5 km.\n\n📲 Seja parceiro: zippa.com.br/parceiro\n📍 Central: (44) 3142-1244\n\n#Zippa #Lojista #Delivery #ZippaOficial"
+      "publicado": true,
+      "legenda": "O cliente pede pelo app, o pedido cai na central e a entrega sai daqui.\n\nSeu comércio na Zippa: R$ 3 por pedido entregue. Entrega avulsa: R$ 7 até 5 km.\n\n📲 Seja parceiro: zippa.com.br/parceiro\n📍 Central: (44) 3142-1244\n\n#Zippa #Lojista #Delivery #ZippaOficial",
+      "resultado": {
+        "instagram": {
+          "media_id": "17964176811014223",
+          "link": "https://www.instagram.com/p/DhfqvvAIKzk/"
+        },
+        "facebook": {
+          "post_id": "635483882987608_122229509738892143",
+          "link": "https://www.facebook.com/635483882987608_122229509738892143"
+        }
+      }
     },
     {
       "id": "z-30-ano",

@@ -672,8 +672,18 @@
         "instagram",
         "facebook"
       ],
-      "publicado": false,
-      "legenda": "Em 2027, a cidade inteira no mesmo app: corrida, entrega e comércio local.\n\nA Zippa é feita por gente daqui, para quem está aqui. Baixe grátis.\n\n📲 Baixe grátis: zippa.com.br/links\n📍 Central: (44) 3142-1244\n\n#Zippa #AnoNovo #Delivery #Mobilidade #ZippaOficial"
+      "publicado": true,
+      "legenda": "Em 2027, a cidade inteira no mesmo app: corrida, entrega e comércio local.\n\nA Zippa é feita por gente daqui, para quem está aqui. Baixe grátis.\n\n📲 Baixe grátis: zippa.com.br/links\n📍 Central: (44) 3142-1244\n\n#Zippa #AnoNovo #Delivery #Mobilidade #ZippaOficial",
+      "resultado": {
+        "instagram": {
+          "media_id": "17988477390130429",
+          "link": "https://www.instagram.com/p/Dhk0XGej1ph/"
+        },
+        "facebook": {
+          "post_id": "635483882987608_122229755162892143",
+          "link": "https://www.facebook.com/635483882987608_122229755162892143"
+        }
+      }
     }
   ]
 }

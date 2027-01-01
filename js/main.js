@@ -97,7 +97,7 @@ document.addEventListener('DOMContentLoaded', () => {
         current = target;
         clearInterval(timer);
       }
-      el.textContent = (isDecimal ? current.toFixed(1) : Math.floor(current)) + suffix;
+      el.textContent = (isDecimal ? current.toFixed(1).replace('.', ',') : Math.floor(current)) + suffix;
     }, 16);
   }
 
@@ -106,8 +106,8 @@ document.addEventListener('DOMContentLoaded', () => {
       if (entry.isIntersecting) {
         const el = entry.target;
         const text = el.textContent.trim();
-        const num = parseFloat(text.replace(/[^0-9.]/g, ''));
-        const suffix = text.replace(/[0-9.]/g, '');
+        const num = parseFloat(text.replace(/[^0-9.,]/g, '').replace(',', '.'));
+        const suffix = text.replace(/[0-9.,]/g, '');
         if (!isNaN(num) && num > 0) {
           animateCounter(el, num, suffix);
         }
